@@ -1,0 +1,97 @@
+table {
+	width: 100%;
+	border-collapse: collapse;
+	border: 1px solid;
+}
+
+td,
+th {
+	padding: 10px 14px;
+	border: 1px solid;
+	text-align: left;
+}
+
+
+
+.App {
+	padding: 24px;
+}
+
+h3 {
+	margin: 0 0 16px;
+}
+
+.pages {
+	margin-top: 16px;
+}
+
+.page-number {
+	display: inline-block;
+	margin: 0 15px;
+	cursor: pointer;
+	transition: 0.2s;
+}
+
+
+
+.page-number.active {
+	font-weight: bold;
+	color: #000;
+	text-decoration: underline;
+}
+
+.show {
+	display: table-row;
+}
+
+.hide {
+	display: none;
+}
+
+form {
+	max-width: 370px;
+}
+
+form p {
+	margin: 8px 0;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+form label {
+	min-width: 100px;
+	text-align: right;
+}
+
+form input {
+	flex: 1;
+	padding: 6px 8px;
+	font-size: 14px;
+}
+
+form button {
+	margin-right: 8px;
+	padding: 6px 12px;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+svg {
+	width: 800px;
+	height: 400px;
+}
+
+svg path,line {
+	fill: none;
+	stroke: black;
+	width: 1px;
+}
+
+svg text {
+	font: 8px Verdana;
+}
+svg {
+    width: 800px;
+    height: 400px;
+}
